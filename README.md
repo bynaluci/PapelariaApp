@@ -115,13 +115,13 @@ PapelariaApp/
 ## Screenshots
 
 ### Login
-![Login](docs\screenshots\login.jpeg)
+![Login](docs/screenshots/login.jpeg)
 
 ### Tela principal
-![Tela principal](docs\screenshots\principal.jpeg)
+![Tela principal](docs/screenshots/principal.jpeg)
 
 ### Nova venda
-![Nova venda](ddocs\screenshots\venda.jpeg)
+![Nova venda](docs/screenshots/venda.jpeg)
 
 ### Controle de estoque
-![Controle de estoque](docs\screenshots\estoque.jpeg)
+![Controle de estoque](docs/screenshots/estoque.jpeg)
